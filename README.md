@@ -18,7 +18,7 @@ Here is example of using Terraform in Azure
 A Service Principal is an application within Azure Active Directory with the authentication tokens Terraform needs to perform actions on your behalf
 
 1. Log into your Azure tenant:
-`az login --tenant 7685c5f0-9e84-468c-817e-4b5d1d97a7cb`
+`az login --tenant xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx`
 2. Select your subscription (if you have more than 1):
 `az account set --subscription xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx`
 3. Create your Service Principal
